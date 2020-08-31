@@ -5,5 +5,5 @@
 <br/>
 &nbsp;&nbsp;&nbsp;其中Bh3玩家占据76%，PCR玩家占据20%。
 <hr/>
-ATSW团致力于为全体团员创造自由的游戏社交环境。ATSW团以“<span style="color:color">收集</span>”快乐为目的，以“<span style="color:color">团员</span>”为前进动力，欢迎您加入ATSW团体!
+ATSW团致力于为全体团员创造自由的游戏社交环境。ATSW团以“`<span style="color:color">`收集`</span>`”快乐为目的，以“<span style="color:color">团员</span>”为前进动力，欢迎您加入ATSW团体!
 临冉：前端技术人员
