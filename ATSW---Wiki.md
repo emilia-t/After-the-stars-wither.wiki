@@ -1,9 +1,3 @@
-
-```
-<style>
-p{colco:red}
-</style>
-```
 ![ATSW log](http://106.53.57.90/img/zxkkwzh_log.png)
 <h2>Welcome to the After-the-stars-wither wiki!</h2>
 <center><b>Welcome to the After-the-stars-wither wiki!</b></center>
