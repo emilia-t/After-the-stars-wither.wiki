@@ -4,7 +4,7 @@
 <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;在星空枯萎之后(After Tht Stars Wither)是一个玩家团体(以下简称ATSW团)，目前主要由Bh3(崩坏三)玩家，PCR(公主连结)玩家等玩家组成。
 <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;其中<b>崩坏三</b>玩家占据85%
+其中<b>崩坏三</b>玩家占据85%
 <br/>
 <b>原神</b>玩家占据20%
 <br/>
