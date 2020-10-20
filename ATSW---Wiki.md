@@ -2,7 +2,7 @@
 <center><b>Welcome to the After-the-stars-wither wiki!</b></center>
 <center><b>欢迎来到“在星空枯萎之后” 百科!</b></center>
 <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;在星空枯萎之后(After Tht Stars Wither)是一个崩坏三玩家逐渐聚集在一起，逐渐形成的玩家团体(以下简称ATSW)，目前主要由Bh3(崩坏三)、YS（原神）、PCR(公主连结)玩家等组成。
+&nbsp;&nbsp;&nbsp;&nbsp;在星空枯萎之后(After Tht Stars Wither)是一个崩坏三玩家逐渐聚集在一起，逐渐形成的玩家团体(以下简称ATSW)，目前主要由Bh3(崩坏三)、YS（原神）、PCR(公主连结)等玩家组成。
 <br/>
 其中：
 <br/>
