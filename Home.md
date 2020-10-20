@@ -1,4 +1,4 @@
-<h2>Welcome to the After-the-stars-wither wiki!</h2>
+``<h2>Welcome to the After-the-stars-wither wiki!</h2>
 <center><b>Welcome to the After-the-stars-wither wiki!</b></center>
 <center><b>欢迎来到“在星空枯萎之后” 百科!</b></center>
 <br/>
@@ -16,5 +16,5 @@
 <hr/>
 ATSW团致力于为全体团员创造自由的游戏社交环境。ATSW团以“<b>收集</b>”快乐为目的，以“<b>团员</b>”为前进动力，欢迎您加入ATSW团体!
 <br>
-<p style="color:'red'">ceshi</p>
+<p `style="color:'red'"`>ceshi</p>
 临冉：前端技术人员
