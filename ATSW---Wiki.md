@@ -1,4 +1,4 @@
-![ATSW log](http://106.53.57.90/img/zxkkwzh_log.png) //设置高宽
+![ATSW log](http://106.53.57.90/img/zxkkwzh_log.png)
 <h2>Welcome to the After-the-stars-wither wiki!</h2>
 <center><b>Welcome to the After-the-stars-wither wiki!</b></center>
 <center><b>欢迎来到“在星空枯萎之后” 百科!</b></center>
